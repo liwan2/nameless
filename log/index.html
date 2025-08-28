@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>梦回古朝 - 登录</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="./bootstrap/font-awesome.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- 背景装饰元素 -->
+        <div class="bg-decoration top-left"></div>
+        <div class="bg-decoration top-right"></div>
+        <div class="bg-decoration bottom-left"></div>
+        <div class="bg-decoration bottom-right"></div>
+        
+        <!-- 主卷轴容器 -->
+        <div class="scroll-container">
+            <div class="scroll-header">
+                <h1>梦回古朝</h1>
+                <p>穿越时空，重写历史</p>
+            </div>
+            
+            <!-- 表单切换按钮 -->
+            <div class="form-tabs">
+                <button class="tab-btn active" data-form="login">登录</button>
+                <button class="tab-btn" data-form="register">注册</button>
+            </div>
+            
+            <!-- 登录表单 -->
+            <form id="loginForm" class="auth-form active">
+                <div class="form-group">
+                    <label for="loginUsername">账号</label>
+                    <div class="input-wrapper">
+                        <i class="fa fa-user"></i>
+                        <input type="text" id="loginUsername" placeholder="请输入账号" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="loginPassword">密码</label>
+                    <div class="input-wrapper">
+                        <i class="fa fa-lock"></i>
+                        <input type="password" id="loginPassword" placeholder="请输入密码" required>
+                    </div>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox-wrapper">
+                        <input type="checkbox" id="rememberMe">
+                        <span class="checkmark"></span>
+                        记住账号
+                    </label>
+                    <a href="#" class="forgot-link">忘记密码?</a>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    进入游戏
+                    <i class="fa fa-arrow-right"></i>
+                </button>
+            </form>
+            
+            <!-- 注册表单 -->
+            <form id="registerForm" class="auth-form">
+                <div class="form-group">
+                    <label for="regUsername">账号</label>
+                    <div class="input-wrapper">
+                        <i class="fa fa-user-plus"></i>
+                        <input type="text" id="regUsername" placeholder="请创建账号" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="regPassword">密码</label>
+                    <div class="input-wrapper">
+                        <i class="fa fa-lock"></i>
+                        <input type="password" id="regPassword" placeholder="请创建密码" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="regConfirmPassword">确认密码</label>
+                    <div class="input-wrapper">
+                        <i class="fa fa-lock"></i>
+                        <input type="password" id="regConfirmPassword" placeholder="请确认密码" required>
+                    </div>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    完成注册
+                    <i class="fa fa-check"></i>
+                </button>
+            </form>
+            
+            <div class="scroll-footer">
+                <p>© 梦回古朝 公元二二三年</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>

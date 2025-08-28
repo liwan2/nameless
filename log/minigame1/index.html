@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>单人双蛇游戏</title>
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="all.min.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>单人双蛇游戏</h1>
+        
+        <div class="score-board">
+            <div class="player-score">
+                <div class="color-indicator player1"></div>
+                <span>墓地蛇得分: <span id="score1">0</span></span>
+            </div>
+            <div class="player-score">
+                <div class="color-indicator player2"></div>
+                <span>银魂蛇得分: <span id="score2">0</span></span>
+            </div>
+        </div>
+        
+        <div class="game-controls">
+            <button id="startBtn" class="control-btn"><i class="fas fa-play"></i> 开始游戏ovo</button>
+            <button id="pauseBtn" class="control-btn" disabled><i class="fas fa-pause"></i> 暂停</button>
+            <button id="restartBtn" class="control-btn"><i class="fas fa-redo"></i> 重新开始omo</button>
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <div class="instructions">
+            <div class="player-controls">
+                <h3>墓地蛇控制 (绿色蛇)</h3>
+                <p>方向键:W A S D 键</p>
+            </div> 
+            <div class="player-controls">
+                <h3>银魂蛇控制 (蓝色蛇)</h3>
+                <p>↑ ↓ ← →</p>
+            </div>
+            <div class="game-rules">
+                <h3>游戏规则</h3>
+                <p>吃到食物得分，撞到墙壁、自己或另一条蛇蛇身则游戏结束</p>
+                <p>空格键可以快速暂停/继续游戏</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
+    
